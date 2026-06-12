@@ -1,0 +1,22 @@
+# Build output
+x64/
+Win32/
+Debug/
+Release/
+bin/
+obj/
+Project1/x64/
+Project1/Win32/
+Project1/Debug/
+Project1/Release/
+Project1/Project1/
+
+# VS internal
+.vs/
+*.user
+*.suo
+*.aps
+*.ncb
+*.opendb
+*.sdf
+ipch/
